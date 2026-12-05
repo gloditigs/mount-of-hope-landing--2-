@@ -18,3 +18,363 @@ body{background:#fbfaf5}.site-header{padding:22px 0}.site-header .container,.her
 
 @media(max-width:980px){.site-header .container,.hero .container{width:min(100% - 48px,1180px)}.brand{width:132px;height:82px}.main-nav{margin:0;gap:34px}.nav-cta{display:none}.hero{padding-top:165px}.hero-grid{grid-template-columns:1fr;gap:60px}.hero-copy{padding-top:20px}.hero-visual{max-width:680px;width:100%;margin:auto}.image-frame{height:570px;border-radius:42px 42px 150px 42px}.card-one{left:-45px;top:45px}.card-two{left:auto;right:-35px;top:230px}.card-three{left:10px;top:auto;bottom:-6px}.service-preview{width:min(100% - 48px,1180px);grid-template-columns:1fr 1fr;gap:0}.service-preview>span{display:none}.service-preview>a{min-height:0;border:1px solid var(--line)!important;border-radius:0;padding:22px 20px}.service-preview>a:last-child{grid-column:1/-1}.gallery-heading{align-items:start;flex-direction:column;gap:25px}.gallery-rail{grid-template-columns:repeat(4,minmax(310px,72vw))}}
 @media(max-width:680px){.site-header .container,.hero .container{width:min(100% - 30px,1180px)}.site-header{padding:10px 0}.brand{width:110px;height:72px}.menu-toggle{margin-top:0}.hero{padding-top:130px}.hero .eyebrow{font-size:12px}.hero h1{font-size:52px}.hero-copy>p{font-size:16px}.hero-actions .btn{min-width:0;min-height:56px}.hero-visual{min-height:500px}.image-frame{height:450px;border-radius:28px 28px 100px 28px}.float-card{min-width:0;min-height:0;padding:12px}.float-card strong{font-size:13px}.card-icon{width:34px;height:34px;font-size:10px}.card-one{left:8px;top:20px}.card-two{right:-4px;left:auto;top:190px}.card-three{left:10px;top:auto;bottom:2px}.service-preview{width:min(100% - 30px,1180px);grid-template-columns:1fr;margin-top:50px}.service-preview>a,.service-preview>a:last-child{grid-column:auto;min-height:0;border-left:0!important}.gallery{padding-bottom:80px}.gallery-rail{width:100%;margin-left:15px;grid-template-columns:repeat(4,minmax(285px,82vw));padding-right:30px}.gallery-item,.gallery-item:nth-child(even){height:410px;margin-top:0}.gallery-heading{margin-bottom:35px}.gallery-heading h2{font-size:44px}}
+
+
+/* =========================================
+   LCAH LEADERSHIP SECTION
+========================================= */
+
+.leadership-section {
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 1px solid rgba(37, 65, 45, 0.15);
+  }
+  
+  /* Section heading */
+  
+  .leadership-heading {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .leadership-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(36px, 4.5vw, 58px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    color: #203d2b;
+    margin: 15px 0 0;
+  }
+  
+  .leadership-heading h2 em {
+    color: #788d60;
+    font-weight: 400;
+  }
+  
+  .leadership-heading > p {
+    max-width: 420px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #667065;
+    margin: 0;
+  }
+  
+  /* Leadership grid */
+  
+  .leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  
+  /* Leadership cards */
+  
+  .leadership-card {
+    background: #ffffff;
+    border: 1px solid #e0e5dc;
+    border-radius: 18px;
+    padding: 32px;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
+  }
+  
+  .leadership-card:hover {
+    transform: translateY(-4px);
+    border-color: #a7b59a;
+    box-shadow: 0 15px 40px rgba(32, 61, 43, 0.06);
+  }
+  
+  /* Profile information */
+  
+  .leadership-profile {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 26px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #e7ebe3;
+  }
+  
+  .leadership-image {
+    width: 110px;
+    height: 130px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9eee5;
+  }
+  
+  .leadership-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+  }
+  
+  /* Placeholder for Nicolas */
+  
+  .leadership-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e6ecdf;
+  }
+  
+  .leadership-placeholder span {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    color: #637b50;
+  }
+  
+  /* Name and position */
+  
+  .leadership-details {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .leadership-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #788d60;
+    margin-bottom: 8px;
+  }
+  
+  .leadership-details h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #203d2b;
+    margin: 0 0 8px;
+  }
+  
+  .leadership-role {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #344d36;
+  }
+  
+  .leadership-secondary-role {
+    display: block;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #788176;
+    margin-top: 5px;
+  }
+  
+  /* Biography */
+  
+  .leadership-bio p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.85;
+    color: #5b665b;
+    margin: 0 0 16px;
+  }
+  
+  .leadership-bio p:last-child {
+    margin-bottom: 0;
+  }
+  
+  /* Responsibilities */
+  
+  .leadership-responsibilities {
+    background: #f4f6f1;
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 24px;
+  }
+  
+  .leadership-responsibilities h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #203d2b;
+    margin: 0 0 15px;
+  }
+  
+  .leadership-responsibilities ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .leadership-responsibilities li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #5b665b;
+  }
+  
+  .leadership-responsibilities li:last-child {
+    margin-bottom: 0;
+  }
+  
+  .leadership-responsibilities li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #788d60;
+  }
+  
+  /* =========================================
+     RESPONSIVE STYLING
+  ========================================= */
+  
+  @media (max-width: 900px) {
+  
+    .leadership-heading {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .leadership-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .leadership-heading > p {
+      max-width: 100%;
+    }
+  
+    .leadership-section {
+      margin-top: 60px;
+      padding-top: 45px;
+    }
+  
+  }
+  
+  @media (max-width: 480px) {
+  
+    .leadership-card {
+      padding: 22px;
+      border-radius: 14px;
+    }
+  
+    .leadership-profile {
+      gap: 15px;
+      align-items: center;
+    }
+  
+    .leadership-image {
+      width: 80px;
+      height: 105px;
+    }
+  
+    .leadership-details h3 {
+      font-size: 23px;
+    }
+  
+    .leadership-label {
+      font-size: 9px;
+      letter-spacing: 1px;
+    }
+  
+    .leadership-role {
+      font-size: 12px;
+    }
+  
+    .leadership-secondary-role {
+      font-size: 11px;
+    }
+  
+    .leadership-bio p {
+      font-size: 14px;
+      line-height: 1.8;
+    }
+  
+    .leadership-heading h2 {
+      font-size: 36px;
+    }
+  
+    .leadership-responsibilities {
+      padding: 18px;
+    }
+  
+    .leadership-placeholder span {
+      font-size: 28px;
+    }
+  
+  }
+  /* =========================================
+   HEADER LOGO
+========================================= */
+
+.site-header .brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 140px;
+    height: 100px;
+    flex-shrink: 0;
+    padding: 8px 0;
+    overflow: visible;
+    box-sizing: border-box;
+  }
+  
+  .site-header .brand img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 140px;
+    max-height: 84px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0;
+    transform: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Header alignment */
+  
+  .site-header .nav-wrap {
+    align-items: center;
+  }
+  
+  /* Tablet */
+  
+  @media (max-width: 900px) {
+    .site-header .brand {
+      width: 120px;
+      height: 85px;
+    }
+  
+    .site-header .brand img {
+      max-width: 120px;
+      max-height: 70px;
+    }
+  }
+  
+  /* Mobile */
+  
+  @media (max-width: 600px) {
+    .site-header .brand {
+      width: 100px;
+      height: 75px;
+      padding: 5px 0;
+    }
+  
+    .site-header .brand img {
+      max-width: 100px;
+      max-height: 65px;
+    }
+  }
